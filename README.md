@@ -1,7 +1,7 @@
 # Coffee Machine Project
 
 ## Overview
-This is a Java-based coffee-making machine simulation. The project demonstrates the functionality of a coffee machine, including making different types of coffee such as Espresso, Latte, and others.
+This is a Java-based coffee-making machine simulation. The project demonstrates the functionality of a coffee machine, including making different types of coffee (Espresso and Latte), with options for roast, milk, syrup and number of servings.
 
 ## Project Structure
 - `Coffee.java`: Defines the base class for all coffee types.
